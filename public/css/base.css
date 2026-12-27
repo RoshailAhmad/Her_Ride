@@ -1,0 +1,25 @@
+@font-face{font-family:Yeseva;src:url(../fonts/yeseva.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;src:url(../fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--blush:#ffe9ef;--petal:#ffd9e4;--rose:#f0457f;--berry:#b80f50;--wine:#3a0726;--ink:#3a0726;--soft:#6d2a4b;--card:#fffafb;--line:#e9a9bf;--good:#17603f;--bad:#a3122b;--r:20px;--disp:Yeseva,Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.55 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--blush)}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.7rem 1.5rem;border:2px solid var(--berry);border-radius:999px;background:var(--berry);color:#fff;font-weight:650;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,box-shadow .2s;box-shadow:0 8px 22px -10px #8a0f4599}
+.btn:hover{background:#94093e;border-color:#94093e;transform:translateY(-2px)}
+.btn:active{transform:none}
+.btn.ghost{background:#fff8faee;color:var(--berry);box-shadow:none}
+.btn.ghost:hover{background:#fff}
+.btn[disabled]{opacity:.6;cursor:default;transform:none}
+:focus-visible{outline:3px solid #7a1fd1;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:1rem;top:-5rem;z-index:50;background:#fff;color:var(--berry);padding:.8rem 1.2rem;border-radius:12px;font-weight:650}
+.skip:focus{top:1rem}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font:400 1.3rem/1 var(--disp);text-decoration:none;min-height:44px}
+.brand svg{width:26px;fill:var(--rose)}
+select,input:not([type=radio],[type=checkbox],[type=file]),textarea{width:100%;min-height:50px;padding:.7rem .95rem;border:1.5px solid #b9708c;border-radius:14px;background:#fff}
+label{font-weight:600}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

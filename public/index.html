@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ride Her Way: rides for women, driven by women</title>
+<meta name="description" content="Book a ride driven by a woman in Islamabad and Rawalpindi. See the driver, the plate and the fare before you book.">
+<meta name="theme-color" content="#ffd9e4">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/yeseva.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="/" aria-label="Ride Her Way, home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C5 20 3 14.5 3 11a6.5 6.5 0 0 1 13-1.5A6.5 6.5 0 0 1 29 11c0 3.5-2 9-13 17Z"/></svg><span>Ride Her Way</span></a>
+  <button id="motion" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="pl" d="M4 2.5 13 8l-9 5.5z"/></svg><span>Pause motion</span></button><nav aria-label="Main"><a href="#fares">Fares</a><a href="#safety">Safety</a><a href="/login" class="pill">Sign in</a></nav>
+</header>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="load" aria-hidden="true"></div>
+<main id="main" tabindex="-1">
+  <section class="scene hero" data-scene="hero" aria-labelledby="h1">
+    <h1 id="h1"><span>Ride</span> <span>her</span> <span>way</span></h1>
+    <div class="copy">
+      <p>Rides for women, driven by women, across Islamabad and Rawalpindi.</p>
+      <div class="row"><a class="btn" href="/ride">Book a ride</a><a class="btn ghost" href="/join?role=driver">Drive with us</a></div>
+    </div>
+  </section>
+  <section class="scene" data-scene="women"><div class="copy tl">
+    <h2>Women in every seat</h2>
+    <p>Every driver is a woman. A person on our team checks her photo and licence before she can take a single ride.</p>
+  </div></section>
+  <section class="scene" data-scene="plate"><div class="copy left">
+    <h2>Check the plate</h2>
+    <p>Before you open the door you know her name, her car, its colour and its plate. The ride only starts when you give her your 4-digit PIN.</p>
+  </div></section>
+  <section class="scene" data-scene="fare" id="fares"><div class="copy right">
+    <h2>Know the fare first</h2>
+    <p>Pick two places. The price you see is the price you pay.</p>
+    <form id="fare" class="card">
+      <label for="from">From</label><select id="from"></select>
+      <label for="to">To</label><select id="to"></select>
+      <p id="fareOut" role="status">Loading fares…</p>
+      <a class="btn" id="fareGo" href="/ride">Book this ride</a>
+    </form>
+  </div></section>
+  <section class="scene night" data-scene="night" id="safety"><div class="copy left">
+    <h2>Late night, lights on</h2>
+    <p>Send one link and someone at home can follow your ride on a map. SOS stays on your screen from booking to drop-off.</p>
+  </div></section>
+  <section class="scene night" data-scene="track"><div class="copy right">
+    <h2>Follow every turn</h2>
+    <p>Watch her come to you, live. If you loved the ride, save her as a favourite and she’ll see your next request first.</p>
+  </div></section>
+  <section class="scene yours" data-scene="yours"><div class="copy end">
+    <h2>Pick her colour</h2>
+    <fieldset id="paints"><legend class="sr">Car colour</legend>
+      <label style="--c:#f0457f"><input type="radio" name="paint" value="rose" checked><span class="sr">Rose</span></label>
+      <label style="--c:#c3042f"><input type="radio" name="paint" value="lipstick"><span class="sr">Lipstick</span></label>
+      <label style="--c:#a67be8"><input type="radio" name="paint" value="lilac"><span class="sr">Lilac</span></label>
+      <label style="--c:#fbe9ea"><input type="radio" name="paint" value="pearl"><span class="sr">Pearl</span></label>
+      <output id="paintName">Rose</output>
+    </fieldset>
+    <div class="row bottom"><a class="btn" href="/ride">Book a ride</a><a class="btn ghost" href="/join?role=driver">Drive with us</a></div>
+  </div></section>
+</main>
+<footer>
+  <p class="brandline">Ride Her Way</p>
+  <p>In an emergency in Pakistan, call <a href="tel:15">15</a> for the police or <a href="tel:1122">1122</a> for rescue.</p>
+  <p class="credit">3D car: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a> by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Recoloured, simplified, logos removed.</p>
+</footer>
+<script type="module" src="js/3d/landing.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{b as a,c as o}from"./stage-D7X2LEOH.js";async function i(r){let c=matchMedia("(prefers-reduced-motion: reduce)").matches,t={...a.hero,d:8.6,y:0,my:0,md:1.6},e=await o(r,{frame:t});if(c)return e.snap(),e;e.play();let n=38,s=setInterval(()=>{if(!r.isConnected){clearInterval(s),e.pause();return}n+=.55,e.to({...t,az:n},t,0)},50);return e}export{i as mount};
